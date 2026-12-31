@@ -1,0 +1,17 @@
+{
+ "name": "rob4_flowaction3d",
+ "group": "P4_ROBOT",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "not better than the mean action",
+ "metric": "val action error, 16 steps, normalised (lower is better)",
+ "value": 2.3774,
+ "chance": 0.8008,
+ "first10_loss": 0.21684,
+ "last10_loss": 0.06845,
+ "gpu_h": 0.087,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-31 15:31",
+ "notes": "3DFlowAction (Zhi et al. 2025): a flow world model predicts how the scene will move, the action chunk is found by optimisation against that flow. Workshop: 2D flow of all moving blocks, a learned action-to-flow model is optimised through, no re-planning check; open loop, normalised actions; with the images of other frames 2.4343 (information); 12.1 M parameters, 20000 steps, batch 32, 41391 train windows, 320 val windows; peak VRAM 3.2 GiB; seed 777"
+}
